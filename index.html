@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;700;900&family=Public+Sans:wght@400;500;700;900&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#137fec",
+              "background-light": "#f6f7f8",
+              "background-dark": "#101922",
+            },
+            fontFamily: {
+              display: ["Public Sans"],
+            },
+            borderRadius: { DEFAULT: "0.25rem", lg: "0.5rem", xl: "0.75rem", full: "9999px" },
+          },
+        },
+      };
+    </script>
+<title>Stitch Design</title>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark">
+<div class="relative flex h-auto min-h-screen w-full flex-col justify-between overflow-x-hidden">
+<div class="flex-grow">
+<header class="sticky top-0 z-10 flex items-center justify-between border-b border-white/[0.05] bg-background-light/80 p-4 pb-3 backdrop-blur-sm dark:bg-background-dark/80">
+<div class="flex w-12 items-center justify-start"></div>
+<h1 class="flex-1 text-center text-lg font-bold text-black dark:text-white">Dashboard</h1>
+<div class="flex w-12 items-center justify-end">
+<button class="flex h-12 w-12 items-center justify-center rounded-full text-black dark:text-white">
+<span class="material-symbols-outlined text-2xl" alt="Notification icon"> notifications </span>
+</button>
+</div>
+</header>
+<main class="p-4">
+<section class="mb-6">
+<h2 class="mb-3 text-2xl font-bold text-black dark:text-white">Overview</h2>
+<div class="grid grid-cols-2 gap-4">
+<div class="flex flex-col items-center justify-center rounded-xl bg-white p-6 text-center shadow-sm dark:bg-background-dark/50">
+<div class="flex h-16 w-16 items-center justify-center rounded-full bg-primary/10 mb-3">
+<span class="material-symbols-outlined text-primary text-4xl" alt="School icon"> school </span>
+</div>
+<p class="font-bold text-black dark:text-white text-lg">Classes</p>
+<p class="text-sm text-black/60 dark:text-white/60">Today</p>
+</div>
+<div class="flex flex-col items-center justify-center rounded-xl bg-white p-6 text-center shadow-sm dark:bg-background-dark/50">
+<div class="flex h-16 w-16 items-center justify-center rounded-full bg-primary/10 mb-3">
+<span class="material-symbols-outlined text-primary text-4xl" alt="Calendar icon"> calendar_month </span>
+</div>
+<p class="font-bold text-black dark:text-white text-lg">Schedule</p>
+<p class="text-sm text-black/60 dark:text-white/60">View</p>
+</div>
+<div class="flex flex-col items-center justify-center rounded-xl bg-white p-6 text-center shadow-sm dark:bg-background-dark/50">
+<div class="flex h-16 w-16 items-center justify-center rounded-full bg-primary/10 mb-3">
+<span class="material-symbols-outlined text-primary text-4xl" alt="Work icon"> work </span>
+</div>
+<p class="font-bold text-black dark:text-white text-lg">Events</p>
+<p class="text-sm text-black/60 dark:text-white/60">Upcoming</p>
+</div>
+<div class="flex flex-col items-center justify-center rounded-xl bg-white p-6 text-center shadow-sm dark:bg-background-dark/50">
+<div class="flex h-16 w-16 items-center justify-center rounded-full bg-primary/10 mb-3">
+<span class="material-symbols-outlined text-primary text-4xl" alt="Task icon"> task_alt </span>
+</div>
+<p class="font-bold text-black dark:text-white text-lg">Tasks</p>
+<p class="text-sm text-black/60 dark:text-white/60">Pending</p>
+</div>
+</div>
+</section>
+<section>
+<h2 class="mb-3 text-2xl font-bold text-black dark:text-white">Quick Actions</h2>
+<div class="grid grid-cols-3 gap-4">
+<a href="#" class="flex flex-col items-center justify-center rounded-xl bg-white p-4 text-center shadow-sm dark:bg-background-dark/50 aspect-square">
+<span class="material-symbols-outlined text-primary text-4xl mb-2" alt="Home icon"> home </span>
+<p class="text-xs font-medium text-primary">Home</p>
+</a>
+<a href="#" class="flex flex-col items-center justify-center rounded-xl bg-white p-4 text-center shadow-sm dark:bg-background-dark/50 aspect-square">
+<span class="material-symbols-outlined text-primary text-4xl mb-2" alt="Add icon"> add_circle </span>
+<p class="text-xs font-medium text-primary">Add</p>
+</a>
+<a href="#" class="flex flex-col items-center justify-center rounded-xl bg-white p-4 text-center shadow-sm dark:bg-background-dark/50 aspect-square">
+<span class="material-symbols-outlined text-primary text-4xl mb-2" alt="Search icon"> search </span>
+<p class="text-xs font-medium text-primary">Search</p>
+</a>
+</div>
+</section>
+</main>
+</div>
+<footer class="sticky bottom-0 z-10 border-t border-white/[0.05] bg-background-light/80 pb-4 pt-2 backdrop-blur-sm dark:bg-background-dark/80">
+<nav class="flex justify-around">
+<a class="flex flex-1 flex-col items-center gap-1" href="#">
+<div class="flex h-8 items-center justify-center rounded-full bg-primary px-6">
+<span class="material-symbols-outlined text-2xl text-white" alt="Dashboard icon"> home </span>
+</div>
+<p class="text-xs font-medium text-primary">Dashboard</p>
+</a>
+<a class="flex flex-1 flex-col items-center gap-1 text-black/60 dark:text-white/60" href="#">
+<div class="flex h-8 items-center justify-center">
+<span class="material-symbols-outlined text-2xl" alt="Calendar icon"> calendar_month </span>
+</div>
+<p class="text-xs font-medium">Schedule</p>
+</a>
+<a class="flex flex-1 flex-col items-center gap-1 text-black/60 dark:text-white/60" href="#">
+<div class="flex h-8 items-center justify-center">
+<span class="material-symbols-outlined text-2xl" alt="Task icon"> task_alt </span>
+</div>
+<p class="text-xs font-medium">Attendance</p>
+</a>
+<a class="flex flex-1 flex-col items-center gap-1 text-black/60 dark:text-white/60" href="#">
+<div class="flex h-8 items-center justify-center">
+<span class="material-symbols-outlined text-2xl" alt="Settings icon"> settings </span>
+</div>
+<p class="text-xs font-medium">Settings</p>
+</a>
+</nav>
+</footer>
+</div>
+</body>
+</html>

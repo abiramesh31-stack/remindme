@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect">
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Noto+Sans%3Awght%40400%3B500%3B700%3B900&amp;family=Public+Sans%3Awght%40400%3B500%3B700%3B900" onload="this.rel='stylesheet'" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#137fec",
+              "background-light": "#f6f7f8",
+              "background-dark": "#101922",
+            },
+            fontFamily: {
+              display: ["Public Sans"],
+            },
+            borderRadius: { DEFAULT: "0.25rem", lg: "0.5rem", xl: "0.75rem", full: "9999px" },
+          },
+        },
+      };
+    </script>
+<title>Stitch Design - Focus Mode</title>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark">
+<div class="relative flex h-auto min-h-screen w-full flex-col justify-between overflow-x-hidden">
+<div class="flex-grow">
+<header class="sticky top-0 z-10 flex items-center justify-between border-b border-white/[0.05] bg-background-light/80 p-4 pb-3 backdrop-blur-sm dark:bg-background-dark/80">
+<div class="flex w-12 items-center justify-start">
+<button class="flex h-12 w-12 items-center justify-center rounded-full text-black dark:text-white">
+<span class="material-symbols-outlined text-2xl"> arrow_back </span>
+</button>
+</div>
+<h1 class="flex-1 text-center text-lg font-bold text-black dark:text-white">Focus Mode</h1>
+<div class="flex w-12 items-center justify-end">
+</div>
+</header>
+<main class="p-4">
+<section class="mb-6 text-center">
+<h2 class="mb-3 text-2xl font-bold text-black dark:text-white">Currently In Session</h2>
+<div class="flex flex-col items-center justify-center gap-4 rounded-xl bg-white p-6 shadow-lg dark:bg-background-dark/50">
+<div class="flex h-20 w-20 flex-shrink-0 items-center justify-center rounded-2xl bg-primary/10">
+<span class="material-symbols-outlined text-primary text-5xl"> school </span>
+</div>
+<div class="text-center">
+<p class="text-3xl font-bold text-black dark:text-white">Introduction to Psychology</p>
+<p class="mt-2 text-xl text-black/60 dark:text-white/60">9:00 AM - 10:30 AM</p>
+<p class="mt-1 text-lg text-black/60 dark:text-white/60">Room 201</p>
+</div>
+<button class="mt-6 rounded-lg bg-primary px-8 py-3 text-white shadow-md hover:bg-primary-dark">View Details</button>
+</div>
+</section>
+<section class="mt-8">
+<h2 class="mb-4 text-xl font-bold text-black/70 dark:text-white/70">Next Up</h2>
+<div class="rounded-lg bg-white p-4 shadow dark:bg-background-dark/50">
+<div class="flex items-center gap-3">
+<div class="flex h-10 w-10 flex-shrink-0 items-center justify-center rounded-lg bg-primary/10">
+<span class="material-symbols-outlined text-primary"> calculate </span>
+</div>
+<div class="flex-grow">
+<p class="font-semibold text-black dark:text-white">Calculus I</p>
+<p class="text-sm text-black/60 dark:text-white/60">11:00 AM - 12:30 PM · Room 305</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+</div>
+<footer class="sticky bottom-0 z-10 border-t border-white/[0.05] bg-background-light/80 p-2 backdrop-blur-sm dark:bg-background-dark/80">
+<nav class="flex justify-around">
+<a class="flex flex-col items-center gap-1" href="#">
+<div class="flex h-8 items-center justify-center bg-primary px-6 rounded-full">
+<span class="material-symbols-outlined text-2xl text-white"> home </span>
+</div>
+<p class="text-xs font-medium text-primary">Dashboard</p>
+</a>
+<a class="flex flex-col items-center gap-1 text-black/60 dark:text-white/60" href="#">
+<div class="flex h-8 items-center justify-center">
+<span class="material-symbols-outlined text-2xl"> calendar_month </span>
+</div>
+<p class="text-xs font-medium">Schedule</p>
+</a>
+<a class="flex flex-col items-center gap-1 text-black/60 dark:text-white/60" href="#">
+<div class="flex h-8 items-center justify-center">
+<span class="material-symbols-outlined text-2xl"> task_alt </span>
+</div>
+<p class="text-xs font-medium">Attendance</p>
+</a>
+<a class="flex flex-col items-center gap-1 text-black/60 dark:text-white/60" href="#">
+<div class="flex h-8 items-center justify-center">
+<span class="material-symbols-outlined text-2xl"> settings </span>
+</div>
+<p class="text-xs font-medium">Settings</p>
+</a>
+</nav>
+</footer>
+</div>
+</body>
+</html>
